@@ -1,0 +1,18 @@
+Logistic Regression
+Accuracy : 0.9177
+Precision: 0.8359
+Recall   : 0.8583
+F1 Score : 0.8470
+
+Decision Tree
+Accuracy : 0.9106
+Precision: 0.8263
+Recall   : 0.8396
+F1 Score : 0.8329
+
+Random Forest
+Accuracy : 0.9304
+Precision: 0.8730
+Recall   : 0.8636
+F1 Score : 0.8683
+
